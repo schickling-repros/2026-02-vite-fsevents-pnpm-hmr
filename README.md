@@ -91,5 +91,5 @@ export default {
 
 ## Related
 
+- https://github.com/fsevents/fsevents/issues/406 (upstream)
 - https://github.com/overengineeringstudio/effect-utils/issues/280
-- https://github.com/fsevents/fsevents/issues/401
