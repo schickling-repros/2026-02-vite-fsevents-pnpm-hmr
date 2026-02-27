@@ -1,0 +1,16 @@
+{
+  "name": "vite-fsevents-pnpm-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check-fsevents": "node check-fsevents.mjs"
+  },
+  "optionalDependencies": {
+    "fsevents": "2.3.3"
+  },
+  "devDependencies": {
+    "vite": "7.3.0"
+  }
+}
